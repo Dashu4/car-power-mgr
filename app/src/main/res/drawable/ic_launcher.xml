@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Dark teal rounded background -->
+    <path
+        android:fillColor="#0D1F2D"
+        android:pathData="M18,4 L90,4 A14,14 0 0,1 104,18 L104,90 A14,14 0 0,1 90,104 L18,104 A14,14 0 0,1 4,90 L4,18 A14,14 0 0,1 18,4 Z" />
+
+    <!-- Subtle inner ring -->
+    <path
+        android:fillColor="#143247"
+        android:pathData="M54,14 A40,40 0 1,1 53.99,14 Z" />
+
+    <!-- Car body silhouette -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M24,62 L29,48 C30.5,44 34,42 38,42 L68,42 C72,42 75.5,44 77,48 L82,62 L85,62 C87.2,62 89,63.8 89,66 L89,75 C89,76.7 87.7,78 86,78 L82,78 L82,82 C82,83.7 80.7,85 79,85 L73,85 C71.3,85 70,83.7 70,82 L70,78 L38,78 L38,82 C38,83.7 36.7,85 35,85 L29,85 C27.3,85 26,83.7 26,82 L26,78 L22,78 C20.3,78 19,76.7 19,75 L19,66 C19,63.8 20.8,62 23,62 Z" />
+
+    <!-- Car windshield -->
+    <path
+        android:fillColor="#0D1F2D"
+        android:pathData="M34,47 L72,47 L75.5,58 L30.5,58 Z" />
+
+    <!-- Headlights -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M25,65 A3.5,3.5 0 1,1 24.99,65 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M83,65 A3.5,3.5 0 1,1 82.99,65 Z" />
+
+    <!-- Crescent sleep moon badge (top right) -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M78,16 A11,11 0 1,0 92,30 A8.5,8.5 0 1,1 78,16 Z" />
+
+    <!-- Small Z sleep accent -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M62,21 L69,21 L69,23 L64,29 L69,29 L69,31 L61,31 L61,29 L66,23 L62,23 Z" />
+</vector>
